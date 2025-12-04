@@ -1,0 +1,36 @@
+# Compiled Object files
+*.o
+*.obj
+*.exe
+
+# Executables
+sequential
+parallel
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# CSV backups
+*.csv.bak
+
+# Excel temporary files
+~$*.xlsx
+
+# Build directories
+build/
+bin/
+
+# Log files
+*.log
